@@ -11,6 +11,10 @@ struct ContentView: View {
     var body: some View {
         
         VStack {
+            Text("I am a developer!!")
+                .font(.largeTitle)
+                .fontWidth(.condensed)
+                .font(.headline)
             Text("What is football to you?!!?")
                 .font(.largeTitle)
                 .fontWeight(.thin)
@@ -29,7 +33,6 @@ struct ContentView: View {
                     .resizable()
                     .foregroundStyle(.purple)
                     .scaledToFit()
-                
             }
            
             
