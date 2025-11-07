@@ -9,13 +9,33 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
+        
         VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+            Text("What is football to you?!!?")
+                .font(.largeTitle)
+                .fontWeight(.thin)
+                .fontDesign(.rounded)
+                .foregroundStyle(.green)
+            HStack {
+                Image(systemName: "figure.american.football")
+                    .resizable()
+                    .foregroundStyle(.blue)
+                    .scaledToFit()
+                Image(systemName: "figure.australian.football")
+                    .resizable()
+                    .foregroundStyle(.indigo)
+                    .scaledToFit()
+                Image(systemName: "figure.indoor.soccer")
+                    .resizable()
+                    .foregroundStyle(.purple)
+                    .scaledToFit()
+                
+            }
+           
+            
         }
         .padding()
+        
     }
 }
 
